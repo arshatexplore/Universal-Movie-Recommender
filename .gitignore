@@ -1,0 +1,12 @@
+# Ignore large dataset files to prevent GitHub push freezes
+*.csv
+*.zip
+*.tar.gz
+
+# Python environment and cache files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.venv/
+env/
